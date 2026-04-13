@@ -1,0 +1,16 @@
+Vi phạm nguyên tắc lập trình:
+
+Việc lặp lại đoạn code model.addAttribute("categories", ...) ở cả 3 hàm GET đang vi phạm nguyên tắc
+lập trình DRY (Don't Repeat Yourself).
+
+Rủi ro về mặt bảo trì code nếu có 20 trang giao diện cần danh sách "Nhóm món ăn":
+
+Khó khăn trong việc thay đổi: Nếu danh sách các nhóm món ăn cần thay đổi (thêm/sửa/xóa),
+lập trình viên phải tìm và sửa ở tất cả 20 vị trí, rất tốn thời gian và dễ bỏ sót.
+Tăng khả năng phát sinh lỗi: Mỗi lần lặp lại code là một cơ hội tạo lỗi. Nếu có lỗi trong việc
+khởi tạo danh sách, lỗi sẽ nhân bản ra 20 lần.
+Code cồng kềnh và khó đọc: Sự lặp lại làm cho code trở nên dài dòng, khó hiểu và khó theo dõi luồng logic.
+Giảm hiệu suất phát triển: Thời gian dành cho việc sao chép/dán code có thể dùng để phát triển
+tính năng mới hoặc tối ưu hóa khác.
+Tăng chi phí bảo trì: Việc sửa lỗi và thêm tính năng mới sẽ tốn nhiều công sức hơn do sự phức tạp
+và phân tán của code.
